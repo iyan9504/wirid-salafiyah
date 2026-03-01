@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="green_primary">#1DB954</color>
+    <color name="green_secondary">#0FA958</color>
+    <color name="green_dark">#0B7A43</color>
+
+    <!-- UI -->
+    <color name="background_light">#F5F7F6</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#1C1C1C</color>
+    <color name="text_secondary">#6B6B6B</color>
+
+</resources>
